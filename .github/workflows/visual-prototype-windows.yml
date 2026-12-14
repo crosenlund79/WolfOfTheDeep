@@ -82,4 +82,4 @@ jobs:
           name: WolfOfTheDeep-BathtubEdition-windows-x64
           path: build/WolfOfTheDeepBathtub
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 3
